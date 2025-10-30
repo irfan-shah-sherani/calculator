@@ -10,7 +10,4 @@ function clearDisplay(){
 
 function calculateResult(){
     display.textContent = eval(display.textContent);
-    setTimeout(()=>{
-        display.textContent = "";
-    },10000)
 }
